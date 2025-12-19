@@ -1,0 +1,200 @@
+@font-face {
+  font-family: "Avatar";
+  src: url("../font/water.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.bg {
+  background: url("/assets/bg2.jpg") no-repeat center;
+  background-size: cover;
+  height: 100%;
+}
+
+.headline {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  margin: 0 15px;
+  flex-direction: column;
+}
+
+h1 {
+  font-family: "Avatar", "Roboto Condensed";
+  color: #fff;
+  font-size: 4rem;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.2);
+  line-height: 3.3rem;
+}
+
+h1 span {
+  font-family: "Avatar";
+  color: #000;
+  display: block;
+}
+.btn {
+  font-family: "Koulen", "Roboto Condensed";
+  text-decoration: none;
+  background: #000;
+  border: #000 solid 2px;
+  color: #fff;
+  padding: 5px 24px;
+  margin: 4px;
+  font-size: 0.9rem;
+}
+.clean {
+  border: #fff solid 2px;
+  background: transparent;
+}
+.sidebyside {
+  display: flex;
+  margin: 0 -3px;
+}
+
+.gradient {
+  /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#162336+0,162336+100&0+0,1+90 */
+  background: -moz-linear-gradient(
+    top,
+    rgba(22, 35, 54, 0) 0%,
+    rgba(22, 35, 54, 1) 90%,
+    rgba(22, 35, 54, 1) 100%
+  ); /* FF3.6-15 */
+  background: -webkit-linear-gradient(
+    top,
+    rgba(22, 35, 54, 0) 0%,
+    rgba(22, 35, 54, 1) 90%,
+    rgba(22, 35, 54, 1) 100%
+  ); /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(
+    to bottom,
+    rgba(22, 35, 54, 0) 0%,
+    rgba(22, 35, 54, 1) 90%,
+    rgba(22, 35, 54, 1) 100%
+  ); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#00162336', endColorstr='#162336',GradientType=0 ); /* IE6-9 */
+  display: block;
+  height: 30%;
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+}
+
+h2 {
+  font-family: "Roboto Condensed", Calibri, Arial;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+  text-transform: uppercase;
+}
+section {
+  margin: 0 15px 30px 15px;
+  clear: both;
+  padding-top: 30px;
+}
+
+.left {
+  float: left;
+}
+.marginright {
+  margin-right: 13px;
+  margin-bottom: 8px;
+}
+.w43 {
+  width: 43%;
+}
+
+.videos {
+  white-space: nowrap;
+  width: calc(100% + 15px);
+  display: block;
+  overflow-y: auto;
+}
+.videos ul {
+  list-style: none;
+  margin-bottom: 10px;
+  font-size: 0;
+}
+.videos ul li {
+  display: inline-block;
+  width: 75%;
+  padding: 5px;
+}
+.videos ul li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.videos ul li img {
+  width: 100%;
+  height: auto;
+  z-index: 0;
+}
+.bgplay {
+  z-index: 1;
+  display: block;
+  position: absolute;
+}
+.play {
+  border: solid 3px #fff;
+  width: 48px;
+  height: 48px;
+  z-index: 1;
+  border-radius: 50%;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.play span {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 10px 0 10px 10px;
+  border-color: transparent transparent transparent #fff;
+  display: block;
+  margin-left: 2px;
+}
+
+.sub_box {
+  background: rgba(255, 255, 255, 0.08);
+  border-bottom: rgba(255, 255, 255, 0.08) solid 1px;
+  border-right: rgba(255, 255, 255, 0.08) solid 1px;
+  border-top: rgba(0, 0, 0, 0.5) solid 1px;
+  border-left: rgba(0, 0, 0, 0.5) solid 1px;
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.subscription,
+.price,
+.benefits {
+  display: block;
+  color: #fff;
+  text-transform: uppercase;
+}
+.subscription {
+  font-size: 1.2rem;
+}
+.price {
+  font-size: 3rem;
+  font-weight: 700;
+}
+.benefits {
+  font-size: 1rem;
+  padding: 0 10%;
+}
+
+.disney {
+  max-width: 259px;
+  width: 90%;
+}
+
+.contain {
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}

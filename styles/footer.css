@@ -1,0 +1,28 @@
+footer {
+  background: #111a29;
+  padding: 40px 0;
+  text-align: center;
+  margin-top: 40px;
+}
+.socials {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+  margin-bottom: 25px;
+}
+.socials a {
+  display: flex;
+  background: #fff;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  text-decoration: none;
+  justify-content: center;
+  align-items: center;
+  margin: 5px;
+  font-size: 1.2rem;
+  color: #162336;
+}
+.copy {
+  color: rgba(255, 255, 255, 0.3);
+}
